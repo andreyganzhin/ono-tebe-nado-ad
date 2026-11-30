@@ -1,1 +1,1 @@
-https://github.com/andreyganzhin/ono-tebe-nado
+https://github.com/andreyganzhin/ono-tebe-nado-ad
